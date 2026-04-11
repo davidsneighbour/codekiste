@@ -1,0 +1,17 @@
+{
+  "name": "@davidsneighbour/codekiste",
+  "description": "Sample code and snippets accompanying kollitsch.dev articles.",
+  "version": "0.0.0",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davidsneighbour/codekiste.git"
+  },
+  "author": "Patrick Kollitsch <davidsneighbourdev+gh@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/davidsneighbour/codekiste/issues"
+  },
+  "homepage": "https://github.com/davidsneighbour/codekiste#readme"
+}
