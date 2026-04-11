@@ -1,0 +1,10 @@
+{
+    "cSpell.customDictionaries": {
+        "workspace-dictionary": {
+            "name": "workspace-dictionary",
+            "path": "${workspaceFolder:codekiste}/.vscode/workspace-dictionary.txt",
+            "addWords": true,
+            "scope": "workspace"
+        }
+    }
+}

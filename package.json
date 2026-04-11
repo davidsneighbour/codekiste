@@ -13,5 +13,22 @@
   "bugs": {
     "url": "https://github.com/davidsneighbour/codekiste/issues"
   },
-  "homepage": "https://github.com/davidsneighbour/codekiste#readme"
+  "homepage": "https://github.com/davidsneighbour/codekiste#readme",
+  "cspell": {
+    "version": "0.2",
+    "language": "en-GB",
+    "ignorePaths": [
+      ".vscode/workspace-dictionary.txt"
+    ],
+    "dictionaryDefinitions": [
+      {
+        "name": "workspace",
+        "path": ".vscode/workspace-dictionary.txt",
+        "addWords": true
+      }
+    ],
+    "dictionaries": [
+      "workspace"
+    ]
+  }
 }
