@@ -1,1 +1,3 @@
-Empty with a purpose (for now).
+# Kollitsch.dev's Code Kiste
+
+This repository contains sample code and snippets accompanying articles on [kollitsch.dev](https://kollitsch.dev). Each branch in this repository represents a self-contained code example for a specific article on kollitsch.dev. It is not intended to be used as a library or package, but rather as a collection of examples and resources for developers. The latest state of a branch reflects the current version of that article's code.
